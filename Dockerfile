@@ -52,6 +52,7 @@ FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af6
 # tools etc. A plain base has none of that; list what we actually need.
 #   git, openssh-client  Claude Code, and asdf plugin installs (git clone)
 #   curl, ca-certificates, xz-utils, gpg  asdf-nodejs download + verification
+#   libatomic1           Node 26 (asdf-installed) links against libatomic.so.1
 #   ripgrep              Claude Code's search tool
 #   shellcheck           linting shell scripts
 RUN apt-get update \
@@ -62,6 +63,7 @@ RUN apt-get update \
       gpg \
       jq \
       less \
+      libatomic1 \
       openssh-client \
       procps \
       ripgrep \
