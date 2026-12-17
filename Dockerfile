@@ -55,6 +55,7 @@ FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af6
 #   libatomic1           Node 26 (asdf-installed) links against libatomic.so.1
 #   ripgrep              Claude Code's search tool
 #   shellcheck           linting shell scripts
+#   vim                  editing when exec'ing into the container
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
       ca-certificates \
@@ -68,6 +69,7 @@ RUN apt-get update \
       procps \
       ripgrep \
       shellcheck \
+      vim \
       xz-utils \
  && rm -rf /var/lib/apt/lists/*
 
