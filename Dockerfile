@@ -13,7 +13,7 @@ RUN apt-get update \
 FROM curl AS asdf
 
 # renovate: datasource=github-releases depName=asdf-vm/asdf
-ARG ASDF_VERSION=v0.20.2
+ARG ASDF_VERSION=v0.20.3
 ARG TARGETARCH=amd64
 
 RUN cd /tmp \
